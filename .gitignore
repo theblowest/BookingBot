@@ -1,0 +1,36 @@
+# 🐍 Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔧 Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# 🔐 Secrets & Environment Variables (ОЧЕНЬ ВАЖНО)
+.env
+.env.*
+!.env.example
+
+# 🐳 Docker & Database
+postgres_data/
+docker-compose.override.yml
+
+# ⚙️ IDE & Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 📦 Distribution / Builds
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 📜 Logs
+*.log
